@@ -120,7 +120,9 @@ export default function App() {
       let current: NavId = "overview";
       for (const item of NAV_ITEMS) {
         const el = document.getElementById(item.id);
-        if (el && el.offsetTop <= probe) current = item.id;
+        if (!el) continue;
+        const top = el.getBoundingClientRect().top + window.scrollY;
+        if (top <= probe) current = item.id;
       }
       if (
         window.innerHeight + window.scrollY >=

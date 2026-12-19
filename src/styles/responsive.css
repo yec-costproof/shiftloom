@@ -1,0 +1,221 @@
+/* ==========================================================================
+   Responsive layout — top bar, hero, overall rhythm
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .main-nav a {
+    padding: 7px 11px;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 1000px) {
+  .main-nav {
+    display: none;
+  }
+
+  .topbar-inner {
+    height: 66px;
+  }
+
+  .hero {
+    padding: 38px 0 18px;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+  }
+
+  .hero-copy {
+    max-width: 680px;
+  }
+
+  .pass-card {
+    max-width: 560px;
+  }
+
+  html {
+    scroll-padding-top: 82px;
+  }
+}
+
+@media (max-width: 720px) {
+  .section {
+    padding: 30px 0;
+  }
+
+  .hero {
+    padding: 28px 0 14px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.55rem, 11.5vw, 3.7rem);
+    margin: 14px 0 18px;
+  }
+
+  .hero-lede {
+    font-size: 0.99rem;
+  }
+
+  .hero-steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+    margin-top: 26px;
+    padding-top: 18px;
+    max-width: 420px;
+  }
+
+  .hero-cta .btn {
+    flex: 1 1 auto;
+  }
+
+  .reset-btn {
+    width: 42px;
+    padding: 0;
+  }
+
+  .reset-label {
+    display: none;
+  }
+
+  .persona-trigger {
+    height: 42px;
+  }
+
+  .persona-trigger-role {
+    display: none;
+  }
+
+  .persona-menu {
+    position: fixed;
+    top: 72px;
+    right: 12px;
+    left: 12px;
+    width: auto;
+    max-height: calc(100vh - 96px);
+    overflow-y: auto;
+  }
+
+  .closing-section {
+    padding-bottom: 38px;
+  }
+
+  .site-footer {
+    padding: 26px 0 22px;
+  }
+
+  .footer-inner {
+    align-items: flex-start;
+  }
+
+  .toast-stack {
+    right: 12px;
+    left: 12px;
+    bottom: 12px;
+    width: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .brand-name {
+    font-size: 1.28rem;
+  }
+
+  .brand-tag {
+    font-size: 0.56rem;
+    letter-spacing: 0.11em;
+  }
+
+  .logo-mark {
+    width: 30px;
+    height: 30px;
+  }
+
+  .topbar-inner {
+    gap: 10px;
+  }
+
+  .topbar-actions {
+    gap: 6px;
+  }
+
+  .persona-trigger {
+    padding: 4px 8px 4px 4px;
+    gap: 7px;
+  }
+
+  .persona-trigger-name {
+    font-size: 0.78rem;
+  }
+
+  .pass-body {
+    padding: 19px 18px 18px;
+  }
+
+  .pass-perf,
+  .pass-perf-bottom {
+    margin-left: -18px;
+    margin-right: -18px;
+  }
+
+  .pass-stamp {
+    width: 72px;
+    height: 72px;
+  }
+
+  .pass-stamp strong {
+    font-size: 1.28rem;
+  }
+
+  .stat-value {
+    font-size: 1.9rem;
+  }
+
+  .filter-row {
+    width: 100%;
+    justify-content: flex-start;
+    border-radius: 16px;
+  }
+
+  .filter-chip {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  .modal-head {
+    padding: 16px 16px 4px;
+  }
+
+  .modal-body {
+    padding: 8px 16px 18px;
+  }
+
+  .reset-preview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .modal-actions .btn {
+    width: 100%;
+  }
+
+  .footer-base {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 380px) {
+  .pass-stats {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+  }
+
+  .pass-stamp {
+    display: none;
+  }
+}
